@@ -60,10 +60,10 @@ so those FOBs need a nice surplus to ensure the armor squads are healthy.
 #### TOW FOBs
 
 If your team has set up a TOW FOB, you will have no end of work. 
-The TOWs cost 500 ammo points per shot, meaning you can only bring two or tree shots per round.
-It is important to keep a well functioning TOW FOB fed, but you must also make sure it doesn't
-completely take you away from your other duties.
-I recommend treating it as your idling job, that you engage in when no other more urgent tasks are requested.
+The TOWs cost 500 ammo points per shot, meaning you can only bring two or tree shots per supply run.
+While it is important to keep a well functioning TOW FOB fed, you must also make sure it doesn't
+consume yor time and take you away from your other duties.
+I recommend treating a TOW FOB as your idling job, that you engage in when no other more urgent tasks are requested.
 
 ### Supply chaining
 
