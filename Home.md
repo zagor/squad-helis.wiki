@@ -45,12 +45,11 @@ Your job as a pilot is to analyze the map and game and figure out where supplies
 
 Most standard infantry FOBs never need more than the initial 600 construction points needed for a HAB and an ammo crate, 
 but they might still need regular refills of ammo. 
-Especially ATs are depending heavily on ammunition availability since they can only carry one or two AT rockets.
-It is therefore important that you don't let FOBs run dry.
+Especially ATs are depending heavily on ammunition availability since they can only carry one or two rockets.
 
-The infantry FOBs are typically the "hottest", where you run the highest risk of getting shot at.
-It is vital that you follow the command chatter and note all vehicle markings on the map to be able to make informed
-decisions about where it is reasonably safe to go. Nobody else can make these calls for you. 
+Infantry FOBs close to the active objectives are typically the hottest.
+It is vital that pilots follow the command chatter and note all vehicle markings on the map, 
+to make informed decisions about where it is reasonably safe to go.
 
 #### Stealth FOBs
 
