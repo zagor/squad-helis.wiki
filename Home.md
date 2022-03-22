@@ -1,3 +1,7 @@
+# Helicopters in Squad
+
+## Helis are under-used
+
 Squad helicopters are popular with pilots, but are typically under-used strategically. There are a number of reasons for this:
 
 ### Inexperienced pilots
@@ -6,8 +10,8 @@ Most players don’t have the patience to train extensively offline. It's a mult
 
 ### Impression of cost
 
-Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, asking for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
+Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
 
 ### Limited established heli meta
 
-People generally don’t have a clear idea how to use helicopters to their advantage beyond the first rush move. Coordinating with helicopters during a game is often seen as a distraction from the objectives and many players simply ignore the existence of helis during games.
+People generally don’t have a clear idea how to use helicopters to their advantage beyond the first rush move. Coordinating with helicopters during a game is sometimes considered a distraction from the objectives and many players simply ignore the existence of helis during games.
