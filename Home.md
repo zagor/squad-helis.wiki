@@ -10,7 +10,7 @@ Let's start adressing that.
 
 ### Inexperienced pilots
 
-Flying in Squad is not easy. It requires many many hours of training to master. Most aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash a lot. Or they are so slow to land that they get shot down easily. 
+Flying in Squad is not easy. It requires many many hours of training to master. Most aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash. Or they are so slow to land that they get shot down easily. 
 
 As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well. Commanders avoid making plans that depend on helicopters, for fear that it will be the weakest link.
 
