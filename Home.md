@@ -44,8 +44,18 @@ This scenario is only rarely combined with placing a radio, due to the urgency o
 
 Heli transport is not recommended for short distances. 
 The time required to coordinate, land, embark, fly, land and disembark is often longer than you think.
-Also you typically don't want to hot drop a squad into the middle of a very hot zone.
-Even if the heli can survive a lot of gunfire, your men can't.
+Additionally, you typically don't want to hot drop a squad into the middle of a very hot zone.
+Even if the heli can survive a lot of gunfire, the squad members can't.
+
+#### The machine guns
+
+If you are being transported in a heli, don’t casually fire the machine guns.
+Machine gun fire from a heli is like a beacon saying "this heli has a squad in it". 
+This immediately makes you a much more valuable target to shoot down or to observe to see where you land and presumably set up a HAB.
+
+Also, while the pilot and co-pilot are protected from gunfire, occupants in the open rear compartment are not.
+The machine gun fire effectively announces to enemies that this heli has people in it that can be killed by careful shots from the ground.
+Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take the challenge.
 
 ### Resupplying FOBs
 
