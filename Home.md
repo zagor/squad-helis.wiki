@@ -107,7 +107,7 @@ This is often the fastest way to establish a new HAB on a large map once the fir
 This is one of the most vulnerable situations for a helicopter. 
 Hovering still above a point makes it visible and shootable from far away, even by handheld AT. It also fairly clearly signals what is going on, so the radio location can be considered revealed to the enemy almost immediately.
 
-A safer and more stealthy method is to perform [Fly-by radio drops](Flyby-Radio-Drops).
+A safer and more stealthy method is to do [Fly-by radio drops](Flyby-Radio-Drops).
 
 ### Scouting
 
