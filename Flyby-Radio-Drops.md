@@ -1,9 +1,12 @@
 Radios can be dropped while the logistics vehicle used is moving. If you act quickly, you can drop a radio from a logi that is speeding past you. You can also drop a radio from a helicopter that is flying past you. There is no speed limit, only a 30m max distance limit between the vehicle and the radio.
 
-This tactic is not widely known or used, but can be a powerful option:
+## Purpose
 
-* You can place a radio in a hot zone without the enemy knowing it happened. A logi can be kept at a safe distance while the SL moves to the radio point, calls in a heli fly-by and drops a radio. The logi can then safely unload supplies on the edge of radio range.
-* Alternatively, the same heli used to drop the radio can come around on a second pass and land nearby to unload supplies. While not as stealthy as the first option, it is much safer than having the heli hover to place a radio and unload on a single pass.
+This tactic is not widely known or used, but can be a powerful option. You can place a radio in a hot zone without the enemy knowing it happened. A logi can be kept at a safe distance while the SL moves to the radio point, calls in a heli fly-by and drops a radio. The logi can then safely unload supplies on the edge of radio range.
+
+Alternatively, the same heli used to drop the radio can come around on a second pass and land nearby to unload supplies. While not as stealthy as the first option, it is much safer than having the heli hover to place a radio and unload on a single pass.
+
+## Coordination
 
 Pulling this move off requires careful coordination between the SL on the ground and the helicopter pilot:
 
@@ -14,10 +17,10 @@ Pulling this move off requires careful coordination between the SL on the ground
 1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight and tell the SL you are on your way.
 1. SL: Bring up your mini-map so you can see the heli approaching. Keep your eyes on the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and you will miss your chance.
 
-## How long is the radio green?
+## Timing
 
 The radio is green while it is inside the 30m-radius sphere moving with the helicopter. 
-The closer you are to the center of the sphere, the longer time you will be inside the sphere and the longer time the radio will be green. 
+The closer you are to the center of the sphere, the longer time you will be inside it and the longer time the radio will be green. 
 Thus the pilot needs to fly low, but the SL can also influence this by choosing a location which will be closer to center of the sphere, over a location that will be on the edge:
 
 ![heli-sphere-house](https://user-images.githubusercontent.com/229360/159442080-3f511ffe-12e5-48df-8c04-691d92c3911b.png)
@@ -27,9 +30,9 @@ Here is a graph showing how long the radio is green during a heli pass of differ
 
 [![speed-height-graph-400](https://user-images.githubusercontent.com/229360/159440727-0f28e5c1-709a-42b8-9704-2059042de950.png)](https://user-images.githubusercontent.com/229360/159440779-98927fd6-3b51-4cb1-8a63-2bef11a8a49e.png)
 
-Example reading: If the heli is flying at 100 knots 15 meters away, the radio will be green for a little less than 0.3 seconds.
+Example reading: If the heli is flying by 15 meters above at 100 knots, the radio will be green for a little less than 0.3 seconds.
 
-Here are some animations showing how that looks on the radio. You may want to view each one by itself to get a feel for how each time feels.
+Here are some animations to show how that looks on the radio. Click to view an image by itself.
 
 [![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
 [![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
