@@ -23,7 +23,7 @@ Thus the pilot needs to fly low, but the SL can also influence this by choosing 
 ![heli-sphere-house](https://user-images.githubusercontent.com/229360/159442080-3f511ffe-12e5-48df-8c04-691d92c3911b.png)
 ![heli-sphere-trees](https://user-images.githubusercontent.com/229360/159442071-af1a2346-005d-4fea-a4b6-1d0cf67a1947.png)
 
-Here is a crude graph showing how long the radio is green during a heli pass of different speeds and distances:
+Here is a graph showing how long the radio is green during a heli pass of different speeds and distances:
 
 [![speed-height-graph-400](https://user-images.githubusercontent.com/229360/159440727-0f28e5c1-709a-42b8-9704-2059042de950.png)](https://user-images.githubusercontent.com/229360/159440779-98927fd6-3b51-4cb1-8a63-2bef11a8a49e.png)
 
