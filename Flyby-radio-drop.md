@@ -1,6 +1,6 @@
 Radios can be dropped while the logistics vehicle used is moving. If you act quickly, you can drop a radio from a logi that is speeding past you. You can also drop a radio from a helicopter that is flying past you. There is no speed limit, only a 30m max distance limit between the vehicle and the radio.
 
-This tactic is not widely known and rarely used, but can be a powerful option when other options for placing a radio are risky:
+This tactic is not widely known or used, but can be a powerful option:
 
 * You can place a radio in a hot zone without the enemy knowing it happened. A logi can be kept at a safe distance while the SL moves to the radio point, calls in a heli fly-by and drops a radio. The logi can then safely unload supplies on the edge of radio range.
 * Alternatively, the same heli used to drop the radio can come around on a second pass and land nearby to unload supplies. While not as stealthy as the first option, it is much safer than having the heli hover to place a radio and unload on a single pass.
