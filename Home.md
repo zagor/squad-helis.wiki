@@ -8,7 +8,7 @@ Helicopters in Squad are popular with pilots, but are nearly always under-used s
 
 Most players don’t have the patience to train extensively offline. It's a multiplayer online game after all, so they join live servers and practice flying during matches. Since helicopter flying is in fact a difficult skill to learn, they crash a lot. Or they are so slow to land that they get shot down easily. As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well and commanders avoid depending on heli transports for fear that that it is a too weak link to trust.
 
-There is is no easy fix for this. It is completely reasonable to mistrust helis as long as pilots keep grabbing helis without actually knowing how to fly. If you are an experienced heli pilot, you have a hill to climb in establishing yourself as such and slowly earning the trust of veterans at the servers you frequent.
+There is is no easy fix for this. It is completely reasonable to mistrust helis as long as pilots keep grabbing them without actually knowing how to fly. If you are an experienced heli pilot, you have a hill to climb in establishing yourself as such and slowly earning the trust of veterans at the servers you frequent.
 
 ### Impression of cost
 
