@@ -57,14 +57,13 @@ to make informed decisions about where it is reasonably safe to go.
 
 #### Stealth FOBs
 
-Just as important as knowing where to supply is to know where **not** to supply!
-Good teams often create forward attack FOBs behind enemy lines, 
-or secondary defense FOBs that have not yet been discovered by enemy.
+Just as important as knowing where to supply is to know where **not** to supply.
+Good teams often build attack HABs behind enemy lines, 
+or secondary defense HABs that have not yet been discovered by the enemy.
 It is important as a pilot to recognize these and not bring a noisy heli hovering there, 
-thus blowing the stealth advantage out the window.
+blowing any stealth advantage out the window.
 
-This is a very common mistake done by pilots over-eager to help. 
-Often these FOBs are not even in need of additional supplies when they are given away by a heli coming in to over-supply them.
+This is a very common mistake done by pilots eager to help. If unsure, ask!
 
 #### Repair stations
 
@@ -88,11 +87,12 @@ The idea is that helis supply not the front-line FOBs but instead drop supplies 
 This allows squad logis to load up on supplies without having to go all the way back to main,
 thus gaining a lot of time.
 
-Supply chaining is especially important on difficult-to-drive maps like the mountainous Skorpo or Lashkar Valley.
+Supply chaining is especially important on slow-to-drive maps like the Skorpo or Lashkar Valley.
 
-It can be a good idea by SLs to create a "dead drop", a radio-only FOB  placed a bit to the side of the map away from most traffic.
-The lack of a HAB makes such a dead drop very difficult to find by the enemy.
-
+It can be a good idea by SLs to create a "dead drop", a radio-only FOB placed a bit to the side away from most traffic.
+You should place it in such a way that there is an open landing zone masked from the expected direction of action, 
+allowing quick and safe heli landings.
+The lack of a HAB makes a well placed dead drop very difficult to find by the enemy even if they notice a heli landing there.
 
 ### Radio drops
 
@@ -100,8 +100,10 @@ This refers to dropping a radio and supplies from a heli to a squad on the groun
 
 This is often the fastest way to establish a new HAB on a large map once the first round of logis have been disabled or abandoned. The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio. The pilot then unloads the supplies and flies away.
 
+This is one of the most vulnerable situations for a helicopter. 
+Hovering still above a point makes it visible and shootable from far away, even by handheld AT. It also fairly clearly signals what is going on, so the radio location can be considered exposed almost immediately.
 
-
+A safer and much more stealth method is to use [Fly-by radio drops](Flyby-Radio-Drops).
 
 ### Scouting
 
