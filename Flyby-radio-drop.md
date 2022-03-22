@@ -1,5 +1,3 @@
-# Fly-by radio drop
-
 Radios can be dropped while the logistics vehicle used is moving. If you act quickly, you can drop a radio from a logi that is speeding past you. You can also drop a radio from a helicopter that is flying past you. There is no speed limit, only a 30m max distance limit between the vehicle and the radio.
 
 This tactic is not widely known and rarely used, but can be a powerful option when other options for placing a radio are risky:
