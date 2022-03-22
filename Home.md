@@ -44,8 +44,8 @@ This scenario is only rarely combined with placing a radio, due to the urgency o
 
 Heli transport is not recommended for short distances. 
 The time required to coordinate, land, embark, fly, land and disembark is often longer than you think.
-Additionally, you typically don't want to hot drop a squad into the middle of a hot zone.
-Even if the heli can survive a lot of gunfire, the squad members can't.
+Additionally, short travel distances typically means high enemy presence and you don't want to hot drop a squad into the middle of a firefight.
+Even if a heli can survive a lot of gunfire, the passengers can't.
 
 If you are being transported in a heli, don’t casually fire the machine guns.
 Machine gun fire from a heli is like a beacon saying "this heli has a squad in it". 
