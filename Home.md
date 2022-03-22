@@ -18,7 +18,7 @@ There is is no quick fix for this. It is completely rational to mistrust helicop
 
 ### Exaggerated impression of cost
 
-Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
+Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is no higher than that of a simple transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
 
 ### Unclear expectations
 
