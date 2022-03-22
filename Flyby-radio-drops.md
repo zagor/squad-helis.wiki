@@ -18,7 +18,7 @@ Pulling this move off requires careful coordination between the SL on the ground
 
 The radio is green while it is inside the 30m-radius sphere moving with the helicopter. 
 The closer you are to the center of the sphere, the longer time you will be inside the sphere and the longer time the radio will be green. 
-Thus the pilot needs to fly low, but the SL can also influence this by choosing a location which is closer to center of the sphere, over a location that is on the edge:
+Thus the pilot needs to fly low, but the SL can also influence this by choosing a location which will be closer to center of the sphere, over a location that will be on the edge:
 
 ![heli-sphere-house](https://user-images.githubusercontent.com/229360/159442080-3f511ffe-12e5-48df-8c04-691d92c3911b.png)
 ![heli-sphere-trees](https://user-images.githubusercontent.com/229360/159442071-af1a2346-005d-4fea-a4b6-1d0cf67a1947.png)
