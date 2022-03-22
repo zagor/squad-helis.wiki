@@ -1,8 +1,6 @@
 # Helicopters in Squad
 
-Helicopters in Squad are popular with pilots, but are nearly always under-used strategically. There are several reasons for this:
-
-## Helis are under-used
+Helicopters in Squad are popular with pilots, but are typically under-used strategically. There are several reasons for this:
 
 ### Inexperienced pilots
 
