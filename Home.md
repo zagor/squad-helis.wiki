@@ -1,9 +1,3 @@
-This is a collection of thoughts about tactics and strategies in the game Squad, with an emphasis on helicopters.
-
-See a table of contents to the right ->
-
----
-
 Helicopters are typically under-used in Squad. There are a number of reasons for this:
 
 ### Poor pilots
@@ -14,8 +8,6 @@ Most players don’t have the patience to train extensively offline. It's a mult
 
 Helicopters are often thought to be more expensive than they are, making people over-cautious about exposing them to risk.
 
-### Unclear how to use them
+### No established heli meta
 
-
-
-People generally don’t know how to use helicopters to their advantage. Coordinating with a helicopter is seen as a distraction from the goal and many players therefore simple cuts them out of their game.
+People generally don’t know how to use helicopters to their advantage, beyond the first rush move. Coordinating with helicopters during games is seen as a distraction from the goal and many players therefore simply ignore their existence during games.
