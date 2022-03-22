@@ -14,20 +14,20 @@ Pulling this move off requires careful coordination between the SL on the ground
 1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight. When you get to 1000m distance, start calling out the distance to the SL every 100m.
 1. SL: Don’t take your eyes off the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and throw an error message.
 
-## How long is the green blink?
+## How long is the radio green?
 
 The radio is green while it is inside the 30m-radius sphere around the helicopter. 
-The closer to the center of the sphere the radio is, the longer time it will be green. 
-This is why the pilot needs to fly low, but the SL can also influence this by choosing a location which is closer to center of the sphere, over a location that is on the edge:
+The closer you are to the center of the sphere, the longer time the radio will be green. 
+Thus the pilot needs to fly low, but the SL can also influence this by choosing a location which is closer to center of the sphere, over a location that is on the edge:
 
 ![heli-sphere-house](https://user-images.githubusercontent.com/229360/159442080-3f511ffe-12e5-48df-8c04-691d92c3911b.png)
 ![heli-sphere-trees](https://user-images.githubusercontent.com/229360/159442071-af1a2346-005d-4fea-a4b6-1d0cf67a1947.png)
 
-This graph shows how long the radio is green during a heli pass of different speeds and heights above the radio:
+Here is a crude graph showing how long the radio is green during a heli pass of different speeds and distances:
 
 [![speed-height-graph-400](https://user-images.githubusercontent.com/229360/159440727-0f28e5c1-709a-42b8-9704-2059042de950.png)](https://user-images.githubusercontent.com/229360/159440779-98927fd6-3b51-4cb1-8a63-2bef11a8a49e.png)
 
-And here are images showing how that looks on the radio:
+And here are animations showing how that looks on the radio:
 
 ![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
 ![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
