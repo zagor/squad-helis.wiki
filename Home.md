@@ -1,6 +1,6 @@
 # Helicopters in Squad
 
-While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, many squad players have no clear idea what to expect or how to best use helicopters to their team's advantage, beyond rushing a cap at round start.
+While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, many squad players have no clear idea what to expect or how to best use helicopters to their team's advantage, beyond rushing a cap at round start. This "leaves money on the table", so to speak. We have a resource that we are often not using anywhere close to its' full potential.
 
 Let's start adressing that.
 
