@@ -6,8 +6,8 @@ Most players don’t have the patience to train extensively offline. It's a mult
 
 ### Impression of cost
 
-Helicopters are big and slow, and suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, asking for a helicopter ride or supply run feels like putting a heli at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the size a drama or a heli being destroyed amplifies the feeling of expense.
+Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, asking for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
 
 ### No established heli meta
 
-People generally don’t know how to use helicopters to their advantage, beyond the first rush move. Coordinating with helicopters during games is seen as a distraction from the goal and many players therefore simply ignore their existence during games.
+People generally don’t have a clear idea how to use helicopters to their advantage beyond the first rush move. Coordinating with helicopters during a game is often seen as a distraction from the objectives and many players simply ignore the existence of helis during games.
