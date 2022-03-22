@@ -16,11 +16,9 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 
 ### Limited established heli meta
 
-People generally don’t have a clear idea how to use helicopters to their team's advantage, beyond rushing a cap at round start.
+People generally don’t have a clear idea how to use helicopters to their team's advantage, beyond rushing a cap at round start. These pages aim to improve this a little.
 
 ## What are helicopters good for?
-
-### Radio drops
 
 ### Troop transport
 
@@ -28,6 +26,10 @@ People generally don’t have a clear idea how to use helicopters to their team'
 
 ### Supply chaining
 
+### Radio drops
+
 ### Scouting
 
 ### Attack
+
+No. 
