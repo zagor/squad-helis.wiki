@@ -1,14 +1,12 @@
 Squad helicopters are popular with pilots, but are typically under-used strategically. There are a number of reasons for this:
 
-### Poor pilots
+### Inexperienced pilots
 
-Most players don’t have the patience to train extensively offline. It's a multiplayer online game after all, so they join live servers and practice flying during matches. Since flying is in fact difficult to learn, they crash a lot. Or they are so slow to land that they get shot down easily. As a result, experienced squad leaders hesitate to put their squad in a helicopter unless they know the pilot well.
+Most players don’t have the patience to train extensively offline. It's a multiplayer online game after all, so they join live servers and practice flying during matches. Since helicopter flying is in fact a difficult skill to learn, they crash a lot. Or they are so slow to land that they get shot down easily. As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well.
 
 ### Impression of cost
 
-Helicopters are big and slow, and suffer from [The Bullseye Effect](The-Bullseye-Effect).
-
-are often thought to be fragile and expensive, making people wary about exposing them to risk. Coupled with the point above about not being sure you can trust the pilots makes this a rational attitude.
+Helicopters are big and slow, and suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, asking for a helicopter ride or supply run feels like putting a heli at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the size a drama or a heli being destroyed amplifies the feeling of expense.
 
 ### No established heli meta
 
