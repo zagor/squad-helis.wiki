@@ -20,7 +20,7 @@ People generally don’t have a clear idea how to use helicopters to their team'
 
 ### Troop transport
 
-Helis can move troops much faster than any other form of transport (except spawn teleportation). This is primarily used in three scenarios:
+Helis can move troops faster than any other form of transport except spawn teleportation. This is primarily used in three scenarios:
 
 1. Round start. Everyone starts at main and no HABs exist to spawn from. Moving squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
 
