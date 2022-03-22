@@ -27,4 +27,9 @@ This graph shows how long the radio is green during a heli pass of different spe
 
 [![speed-height-graph-400](https://user-images.githubusercontent.com/229360/159440727-0f28e5c1-709a-42b8-9704-2059042de950.png)](https://user-images.githubusercontent.com/229360/159440779-98927fd6-3b51-4cb1-8a63-2bef11a8a49e.png)
 
-It's a 
+And here are images showing how long that actually is:
+
+![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
+![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
+![radio-active-300ms](https://user-images.githubusercontent.com/229360/159445958-29dccb84-3097-4ee8-beb7-f09bde124ee2.gif)
+![radio-active-200ms](https://user-images.githubusercontent.com/229360/159445944-c9405f55-49ed-442b-80bf-765ca4b0f983.gif)
