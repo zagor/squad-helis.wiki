@@ -118,4 +118,4 @@ but also HABs and general troop movement is important information.
 ### Attack
 
 No. While all helis have two machine guns, it is exceedingly difficult to hit anything with them.
-At most, they can be used to harass other enemy helis.
+At most, they can be used to harass enemy helis.
