@@ -13,8 +13,8 @@ Pulling this move off requires careful coordination between the SL on the ground
 1. SL: Choose a location for the radio. Make sure it is reachable by the heli without having to stop. Higher is better than lower, keep the 30m limit in mind. If you are considering a building, pick one with an upper floor and place the radio there.
 1. SL: Mark the desired radio location exactly on the map using the yellow radio mark and go there.
 1. SL: Call the heli and ask for a fly-by drop. Explain to the pilot that he needs to fly directly over the radio mark, as low as he safely can.
-1. SL: Take out the radio and position the orange outline where you want to place it.
 1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight and tell the SL you are on your way.
+1. SL: Take out the radio and position the orange outline where you want to place it.
 1. SL: Bring up your mini-map so you can see the heli approaching. Keep your eyes on the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and you will miss your chance.
 
 ## Timing
