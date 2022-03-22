@@ -1,32 +1,40 @@
 # Helicopters in Squad
 
-Helicopters in Squad are popular with pilots, but are typically under-used strategically. There are several reasons for this:
+While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, squad players in general don’t have a clear idea what to expect or how to best use helicopters to their team's advantage, beyond rushing a cap at round start.
+
+These pages aim to help with this.
+
+## The problem with helicopters in Squad
 
 ### Inexperienced pilots
 
-Most players don’t have the patience to train extensively offline. It's a multiplayer online game after all, so they join live servers and practice flying during matches. Since helicopter flying is in fact a difficult skill to learn, they crash a lot. Or they are so slow to land that they get shot down easily. As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well and commanders avoid depending on heli transports for fear that that it is a too weak link to trust.
+Helicopter flying is not easy. It requires many many hours of training to master. Most aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers and practice flying during matches and crash a lot. Or they are so slow to land that they get shot down easily. 
+
+As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well and commanders avoid making plans that depend on helicopters for fear that it will be the weakest link.
 
 There is is no easy fix for this. It is completely rational to mistrust helis as long as pilots keep grabbing them without actually knowing how to fly. If you are an experienced heli pilot, you have a hill to climb in establishing yourself as such and slowly earning the trust of veterans at the servers you frequent.
 
-### Impression of cost
+### Exaggerated impression of cost
 
-Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is in fact no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
+Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is no higher than that of a lowly transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
 
-### Limited established heli meta
+### Unclear expectations
 
-People generally don’t have a clear idea how to use helicopters to their team's advantage, beyond rushing a cap at round start. These pages aim to improve on this a little.
+What can I, as SL or commander, reasonably expect helis to help me with? What are they good for? Well:
 
 ## What are helicopters good for?
 
 ### Troop transport
 
-Helis can move troops faster than any other form of transport except spawn teleportation. This is primarily used in three scenarios:
+Helis can move troops faster than any other form of transport except spawn teleportation. There are four main scenarios for this:
 
 1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
 
-2. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went east instead of west. Instead of every squad member suiciding to respawn on a more relevant point, a heli can pick them up and place them in a new strategic location. This is sometimes combined with placing a new radio.
+1. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went east instead of west. Instead of every squad member suiciding to respawn on a more relevant point, a heli can pick them up and place them in a new strategic location. This is sometimes combined with placing a new radio.
 
-3. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. This scenario is rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
+1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. This scenario is rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
+
+1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves placing a radio. There is less focus on speed and more on establishing a foothold.
 
 ### Resupplying FOBs
 
@@ -64,10 +72,11 @@ so those FOBs need a nice surplus to ensure the armor squads are healthy.
 #### TOW FOBs
 
 If your team has set up a TOW FOB, you will have no end of work. 
-The TOWs cost 500 ammo points per shot, meaning you can only bring two or tree shots per supply run.
+The TOWs cost 500 ammo points per shot, meaning you can only bring two or three shots per supply run.
+
 While it is important to keep a well functioning TOW FOB fed, you must also make sure it doesn't
-consume yor time and take you away from your other duties.
-I recommend treating a TOW FOB as your idling job, that you engage in when no other more urgent tasks are requested.
+consume all your time and take you away from other duties.
+I recommend treating a TOW FOB as your idling job, that you engage in when no other more urgent tasks are required.
 
 ### Supply chaining
 
