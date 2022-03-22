@@ -40,6 +40,10 @@ This scenario is only rarely combined with placing a radio, due to the urgency o
 
 1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves dropping a radio and supplies. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
 
+Heli transport is **not** recommended for short distances. 
+The time it takes to synchronize, land, embark, fly, land and disembark is usually slightly longer than you think.
+Also you don't want enemy to hear the heli operating all this time and be prepared for your arrival.
+
 ### Resupplying FOBs
 
 This is often the bulk of activity heli pilots engage in during games. 
