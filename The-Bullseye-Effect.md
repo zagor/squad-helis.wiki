@@ -4,7 +4,7 @@ As a pilot, there are a number of ways to reduce the impact of the bullseye effe
 
 ### Be sneaky
 
-Avoid revealing to enemy observers where you are about to land, or even that you are about to land. Fly as if you are passing through on your way somewhere else, then suddenly stop and drop into your landing zone as quickly as possible. With a practiced j-hook, you can go from cruising the treetops at 140 knots to parked on the ground in as little as 200m and 5 seconds.
+Avoid revealing to enemy observers where you are about to land, or even that you are about to land. Fly as if you are passing through on your way somewhere else, then suddenly stop and drop into your landing zone as quickly as possible. With practice, you can go from cruising the treetops at 140 knots to parked on the ground in as little as 200m and 5 seconds.
 
 ### Land on the ground instead of hovering
 
