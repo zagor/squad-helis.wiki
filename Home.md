@@ -2,7 +2,7 @@ Helicopters are typically under-used in Squad. There are a number of reasons for
 
 ### Poor pilots
 
-Most players don’t have the patience to train extensively offline. It's a multiplayer online game, after all. So they join servers and practice flying during live matches, i.e they crash a lot. Or they are so slow to land that they get shot down. As a result, experienced squad leaders are hesitatant to put their squads in a helicopter unless they know the pilot well.
+Most players don’t have the patience to train extensively offline. It's a multiplayer online game, after all. So they join servers and practice flying during live matches, i.e they crash a lot. Or they are so slow to land that they get shot down. As a result, experienced squad leaders hesitate to put their squad in a helicopter unless they know the pilot well.
 
 ### Impression of cost
 
