@@ -55,7 +55,7 @@ This immediately makes you a much more valuable target to shoot down or to obser
 
 Also, while the pilot and co-pilot are protected from gunfire, occupants in the open rear compartment are not.
 The machine gun fire effectively announces to enemies that this heli has people in it that can be killed by careful shots from the ground.
-Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take the challenge.
+Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take you up on it.
 
 ### Resupplying FOBs
 
