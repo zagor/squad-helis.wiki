@@ -102,25 +102,29 @@ I recommend treating a TOW FOB as your idling job, that you do when no other mor
 ### Supply chaining
 
 An underrated principle in Squad is that of supply chains.
-The idea is that helis supply not the front-line FOBs but instead drop supplies some distance away from the action.
-This allows squad logis to load up on supplies without having to go all the way back to main,
+The idea is that helis supply not the front-line FOBs but instead drop supplies some distance away from the action,
+such as the FOB that previously was the front.
+This allows squad logis to get supplies for new HABs without having to go all the way back to main,
 thus gaining a lot of time.
 
 Supply chaining is especially important on slow-to-drive maps like the Skorpo or Lashkar Valley.
 
-It can be a good idea by SLs to create a "dead drop", a radio-only FOB placed a bit to the side away from most traffic.
-You should place it in such a way that there is an open landing zone masked from the expected direction of action, 
+It can be a good idea by SLs to create a "dead drop", a radio-only FOB placed a bit to the side away from the heaviest traffic.
+You should ideally place it in such a way that there is an open landing zone masked from the direction of action, 
 allowing quick and safe heli landings.
-The lack of a HAB makes a well placed dead drop very difficult to find by the enemy even if they notice a heli landing there.
+The lack of a HAB makes a well placed dead drop difficult to find by the enemy, even if they notice helis landing there.
 
 ### Radio drops
 
-This refers to dropping a radio and supplies from a heli to a squad on the ground.
+This refers to dropping a radio and supplies from a heli to a squad already out on the battlefield.
 
-This is often the fastest way to establish a new HAB on a large map once the first round of logis have been disabled or abandoned. The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio. The pilot then unloads the supplies and flies away.
+This is sometimes the only way to establish new HABs as logis get destroyed or end up stuck in bad locations. 
+The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio.
+The pilot then unloads the supplies and flies away.
 
-This is one of the most vulnerable situations for a helicopter. 
-Hovering still above a point makes it visible and shootable from far away, even by handheld AT. It also fairly clearly signals what is going on, so the radio location can be considered revealed to the enemy almost immediately.
+This is one of the most dangerous situations for a helicopter. 
+Hovering still above a point makes it visible and shootable from far away, even by handheld AT.
+It also fairly clearly signals what is going on, revealing the radio location to any observing enemy.
 
 A safer and more stealthy method is to do [Fly-by radio drops](Flyby-Radio-Drops).
 
