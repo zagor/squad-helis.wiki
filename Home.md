@@ -22,7 +22,7 @@ People generally don’t have a clear idea how to use helicopters to their team'
 
 Helis can move troops faster than any other form of transport except spawn teleportation. This is primarily used in three scenarios:
 
-1. Round start. Everyone starts at main and no HABs exist to spawn from. Moving squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
+1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
 
 2. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went east instead of west. Instead of every squad member suiciding to respawn on a more relevant point, a heli can pick them up and place them in a new strategic location. This is sometimes combined with placing a new radio.
 
