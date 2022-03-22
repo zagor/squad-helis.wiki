@@ -11,13 +11,13 @@ Pulling this move off requires careful coordination between the SL on the ground
 1. SL: Mark the desired radio location exactly on the map using the yellow radio mark and go there.
 1. SL: Call the heli and ask for a fly-by drop. Explain to the pilot that he needs to fly directly over the radio mark, as low as he safely can.
 1. SL: Take out the radio and position the orange outline where you want to place it.
-1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight. When you get to 1000m distance, start calling out the distance to the SL every 100m.
-1. SL: Don’t take your eyes off the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and throw an error message.
+1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight and tell the SL you are on your way.
+1. SL: Bring up your mini-map so you can see the heli approaching. Keep your eyes on the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and you will miss your chance.
 
 ## How long is the radio green?
 
-The radio is green while it is inside the 30m-radius sphere around the helicopter. 
-The closer you are to the center of the sphere, the longer time the radio will be green. 
+The radio is green while it is inside the 30m-radius sphere moving with the helicopter. 
+The closer you are to the center of the sphere, the longer time you will be inside the sphere and the longer time the radio will be green. 
 Thus the pilot needs to fly low, but the SL can also influence this by choosing a location which is closer to center of the sphere, over a location that is on the edge:
 
 ![heli-sphere-house](https://user-images.githubusercontent.com/229360/159442080-3f511ffe-12e5-48df-8c04-691d92c3911b.png)
@@ -27,9 +27,11 @@ Here is a crude graph showing how long the radio is green during a heli pass of 
 
 [![speed-height-graph-400](https://user-images.githubusercontent.com/229360/159440727-0f28e5c1-709a-42b8-9704-2059042de950.png)](https://user-images.githubusercontent.com/229360/159440779-98927fd6-3b51-4cb1-8a63-2bef11a8a49e.png)
 
-And here are animations showing how that looks on the radio:
+Example reading: If the heli is flying at 100 knots 15 meters away, the radio will be green for a little less than 0.3 seconds.
 
-![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
-![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
-![radio-active-300ms](https://user-images.githubusercontent.com/229360/159445958-29dccb84-3097-4ee8-beb7-f09bde124ee2.gif)
-![radio-active-200ms](https://user-images.githubusercontent.com/229360/159445944-c9405f55-49ed-442b-80bf-765ca4b0f983.gif)
+Here are some animations showing how that looks on the radio. You may want to view each one by itself to get a feel for how each time feels.
+
+[![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
+[![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
+[![radio-active-300ms](https://user-images.githubusercontent.com/229360/159445958-29dccb84-3097-4ee8-beb7-f09bde124ee2.gif)](https://user-images.githubusercontent.com/229360/159445958-29dccb84-3097-4ee8-beb7-f09bde124ee2.gif)
+[![radio-active-200ms](https://user-images.githubusercontent.com/229360/159445944-c9405f55-49ed-442b-80bf-765ca4b0f983.gif)](https://user-images.githubusercontent.com/229360/159445944-c9405f55-49ed-442b-80bf-765ca4b0f983.gif)
