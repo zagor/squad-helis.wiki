@@ -24,13 +24,48 @@ People generally don’t have a clear idea how to use helicopters to their team'
 
 Helis can move troops much faster than any other form of transport (except spawn teleportation). This is primarily used in three scenarios:
 
-1. Round start. Everyone starts at main and no HABs exist to spawn from. Moving squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is nearly always combined with the moved squad placing a radio and unloading supplies.
+1. Round start. Everyone starts at main and no HABs exist to spawn from. Moving squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
 
-2. Early/mid-game regrouping. A squad might become stuck on the wrong side of the map because the caps went east instead of west etc. Instead of every squad member suiciding to spawn on a more relevant HAB, a heli can pick them up and place them in a new strategic location. This is sometimes combined with placing a radio.
+2. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went east instead of west. Instead of every squad member suiciding to respawn on a more relevant point, a heli can pick them up and place them in a new strategic location. This is sometimes combined with placing a new radio.
 
-3. Late-game retreating. Games sometimes turn quickly, and if the enemy team manages to wipe the defense HABs there is no way for the team to fall back and defend. A swift heli pickup and hot drop can make a big difference. This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
+3. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. This scenario is rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
 
 ### Resupplying FOBs
+
+This is often the bulk of activity heli pilots engage in during games. 
+Your job as a pilot is to analyze the map and game and figure out where supplies are needed:
+
+#### Infantry FOBs
+
+Most standard infantry FOBs never need more than the initial 600 construction points needed for a HAB and an ammo crate, 
+but they might still need regular refills of ammo. 
+Especially ATs are depending heavily on ammunition availability since they can only carry one or two AT rockets.
+It is therefore important that you don't let FOBs run dry.
+
+#### Stealth FOBs
+
+Just as important as knowing where to supply is to know where _not_ to supply!
+Good teams often create forward attack FOBs behind enemy lines, 
+or secondary defense FOBs that have not yet been discovered by enemy.
+It is important as a pilot to recognize these and not bring a noisy heli hovering there, 
+thus blowing the stealth advantage out the window.
+
+This is a very common mistake done by pilots over-eager to help. 
+Often these FOBs are not even in need of additional supplies when they are given away by a heli coming in to over-supply them.
+
+#### Repair stations
+
+Typically the armor squads will want to build one or more repair stations around the map.
+These cost 500 to build but also consume both construction and ammunition points when repairing and rearming the vehicles, 
+so those FOBs need a nice surplus to ensure the armor squads are healthy.
+
+#### TOW FOBs
+
+If your team has set up a TOW FOB, you will have no end of work. 
+The TOWs cost 500 ammo points per shot, meaning you can only bring two or tree shots per round.
+It is important to keep a well functioning TOW FOB fed, but you must also make sure it doesn't
+completely take you away from your other duties.
+I recommend treating it as your idling job, that you engage in when no other more urgent tasks are requested.
 
 ### Supply chaining
 
