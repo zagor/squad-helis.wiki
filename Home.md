@@ -38,7 +38,7 @@ This is sometimes combined with placing a new radio.
 1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
 This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
 
-1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves placing a radio. There is less focus on speed and more on establishing a foothold.
+1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves dropping a radio and supplies. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
 
 ### Resupplying FOBs
 
@@ -74,16 +74,34 @@ so those FOBs need a nice surplus to ensure the armor squads are healthy.
 
 #### TOW FOBs
 
-If your team has set up a TOW FOB, you will have no end of work. 
+When your team has an active TOW FOB, pilots have no end of work.
 The TOWs cost 500 ammo points per shot, meaning you can only bring two or three shots per supply run.
 
-While it is important to keep a well functioning TOW FOB fed, you must also make sure it doesn't
-consume all your time and take you away from other duties.
-I recommend treating a TOW FOB as your idling job, that you engage in when no other more urgent tasks are required.
+While it is important to keep a well functioning TOW FOB fed,
+you must also make sure it doesn't consume all your time and take you away from other duties.
+I recommend treating a TOW FOB as your idling job, that you do when no other more urgent tasks are required.
 
 ### Supply chaining
 
+A highly underrated process in Squad is that of supply chains.
+The idea is that helis supply not the front-line FOBs but instead drop supplies some distance away from the action.
+This allows squad logis to load up on supplies without having to go all the way back to main,
+thus gaining a lot of time.
+
+Supply chaining is especially important on difficult-to-drive maps like the mountainous Skorpo or Lashkar Valley.
+
+It can be a good idea by SLs to create a "dead drop", a radio-only FOB  placed a bit to the side of the map away from most traffic.
+The lack of a HAB makes such a dead drop very difficult to find by the enemy.
+
+
 ### Radio drops
+
+This refers to dropping a radio and supplies from a heli to a squad on the ground.
+
+This is often the fastest way to establish a new HAB on a large map once the first round of logis have been disabled or abandoned. The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio. The pilot then unloads the supplies and flies away.
+
+
+
 
 ### Scouting
 
