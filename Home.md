@@ -6,7 +6,7 @@ Let's start adressing that.
 
 / Baxter
 
-## The problem with helicopters in Squad
+## Problems with helicopters in Squad
 
 ### Inexperienced pilots
 
