@@ -16,7 +16,7 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 
 ### Limited established heli meta
 
-People generally don’t have a clear idea how to use helicopters to their advantage beyond the first rush move. Coordinating with helicopters during a game is sometimes considered a distraction from the objectives and many players simply ignore the existence of helis during games.
+People generally don’t have a clear idea how to use helicopters to their team's advantage, beyond rushing a cap at round start.
 
 ## What are helicopters good for?
 
