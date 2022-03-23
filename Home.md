@@ -204,26 +204,26 @@ At most, they can be used to harass enemy helis.
 
 ## Helicopter squads
 
-### Lead pilot only
+### Pilot only
 
-Typically, helicopters squads are just a single pilot.
-He has no other priorities than helping the rest of the team with whatever they need.
+Typically, helicopters squads consist of just a single pilot.
+He has no agenda of his own, his only priority is helping the team succeed.
 
-But does it have to be that way?
-Let's look at some alternatives and analyze their effect:
+But does it have to be that way? Are there better options?
+Let's look at some alternatives and their outcomes:
 
 ### Lead pilot plus copilot/gunner
 
 This is the standard "bored friend, can I just tag along with you for a while" scenario.
 Which, of course, is fine. It's a game, it doesn't have to be super serious all the time.
 
-But let's be clear that it isn't a very good allocation of 2% of the team's manpower.
+But let's be clear that this isn't good allocation of manpower.
 A copilot can be useful, sure:
 * He can double the unloading speed which is sometimes useful, but mostly it doesn't really matter.
 * He can help scout for enemy armor and assets, although only the lead pilot has the ability to zoom so he is quite restricted in that role.
-* He can man a machine gun. But as discussed before, these guns are mainly cosmetic and have very limited tactical use.
+* He can man a machine gun. But as discussed before, these guns are mainly cosmetic and have limited tactical use.
 
-None of these jobs are remotely as useful as being one more pair of boots on the ground, working the objectives.
+None of these jobs are nearly as useful as being one more pair of boots on the ground, working the objectives.
 
 ### Full squad, pilot is SL
 
