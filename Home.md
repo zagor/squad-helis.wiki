@@ -17,7 +17,7 @@ Nothing else in Squad is remotely as fragile as the helicopter rotors.
 You cannot nudge anything, no matter how gently.
 There is zero margin of error. 
 If you touch _anything_, the rotor blows. 
-Not only do you then have to repair it, you cannot start the helicopter again until you have found a vehicle to help push the heli out of the obstacle.
+Not only do you then have to repair it, you often cannot start the helicopter again until you have found a vehicle to push the heli away from of the obstacle.
 
 Much of Squad pilot training is gradually shaving away these small mistakes, building consistency and reliability. 
 It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded needing outside help.
