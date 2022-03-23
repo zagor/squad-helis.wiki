@@ -16,9 +16,8 @@ Squad flying is also more "arcade-like" than most simulators. If you fly slow an
 The helis are big heavy transport vehicles, but they are overpowered and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
 
 Nothing in Squad is as fragile as a helicopter's rotors. 
-The tiniest mistake will critically damage your helicopter, and draw sighs and jeers from your teammates. 
-You cannot nudge any obstacle, no matter how gently.
-There is zero margin for error. 
+The tiniest mistake will critically damage your helicopter (and draw sighs and jeers from your teammates). 
+You cannot nudge any obstacle, no matter how gently. There is zero margin for error. 
 If you touch _anything_, the rotor blows. 
 Not only do you then have to repair it, you often cannot start the helicopter again until you have found a vehicle to push the heli away from of the obstacle.
 
