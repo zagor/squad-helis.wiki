@@ -32,7 +32,7 @@ Here is a graph showing how long the radio is green during a heli pass of differ
 
 Example reading: If the heli is flying by 15 meters above at 100 knots, the radio will be green for a little less than 0.3 seconds.
 
-Here are some animations to show how that looks on the radio. Click to view an image by itself.
+Here are animations showing how radios active for different amounts of time. Click to view an image by itself.
 
 [![radio-active-1s](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)](https://user-images.githubusercontent.com/229360/159445978-b5cc936a-6e35-4258-bf70-e87f1f6bd77e.gif)
 [![radio-active-500ms](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)](https://user-images.githubusercontent.com/229360/159445971-e1a20f50-585a-4359-b1c3-a53137c387ad.gif)
