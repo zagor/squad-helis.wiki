@@ -235,6 +235,6 @@ You already have the task of talking in local chat, in your squad channel and in
 Now you're saying that you, on top of that, want to relay communications between other squad leaders and your pilot?
 
 Unless you are a multitasking comms god, that's not going to work. 
-That heli will become your personal squad heli, to the detriment of the rest of the team.
+That heli will become your personal squad taxi, to the detriment of the rest of the team.
 You are intentionally reducing the usefulness of a team resource.
 Even if you say you're fine with that, chances are high your fellow squad leaders will disagree.
