@@ -66,7 +66,7 @@ Well, let's start:
 
 Helis move troops long distances significantly faster than logis. There are four main scenarios when this is useful:
 
-1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is crucial. Starting a round without an infantry squad in each heli is like playing the game with one hand tied behind your back. Don't do it.
+1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is crucial. Starting a round without an infantry squad in each heli is like playing the game with one hand tied behind your back. 
 If you want to keep a logi with your squad, put one or two members in the logi and the rest in the heli. Round start transports always place a radio.
 
 1. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went another way than they gambled. 
@@ -169,18 +169,23 @@ A safer and less conspicuous method is to do [fly-by radio drops](Flyby-Radio-Dr
 
 ### Back capping
 
-If no infantry squad wants to ride in a heli during round start, it can be used for back capping.
-This is not necessarily a great idea, for two reasons:
+On some RAAS layers, the random caps can be very far apart. 
+A good way of speeding up the capping is to keep one squad in a heli in the air,
+waiting for the next cap and land there as soon at is revealed.
+This can save minutes and give your team a strong head start.
 
-* Capping a point requires the pilot to exit the heli, which means he needs to land close to the point.
+If no infantry squad wants to use a heli during round start, it can be used for solo back capping.
+There are however caveats to this tactic:
+
+* Capping a point requires the pilot to exit the heli, which means he needs to park the heli close to the point.
 This is not always easy, especially on mountain maps like Lashkar.
 
-* If you are not using helis to build HABs at round start, you are intentionally crippling your early game.
-Maybe this is because you don't trust your pilot, 
-but then can you trust him to successfully land and cap the point?
+* If you are not using helis to build HABs at round start, and this is because you don't trust the pilot, 
+do you really trust him to successfully land and cap the point?
+If he fails, your early game is frozen until someone else changes their plans and drives there.
 
 A safer option is to send a single infantry player with the heli so he can jump out
-from hover instead of the pilot having to find a nice parking spot.
+from a hover instead of the pilot having to find a nice parking spot.
 
 ### Scouting
 
