@@ -182,10 +182,10 @@ This is not always easy, especially on mountain maps like Lashkar.
 
 * If you are not using helis to build HABs at round start, and this is because you don't trust the pilot, 
 do you really trust him to successfully land and cap the point?
-If he fails, your early game is frozen until someone else changes their plans and drives there.
+If he fails, your early game is stalled until another squad abandons their plan and drives there.
 
 A safer option is to send a single infantry player with the heli so he can jump out
-from a hover instead of the pilot having to find a nice parking spot.
+from a hover instead of the pilot having to find a safe parking spot.
 
 ### Scouting
 
