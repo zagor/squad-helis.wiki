@@ -196,5 +196,37 @@ Typically, helicopters squads are just a single pilot.
 People sometimes experiment with other configurations,
 let's look at some examples and analyze their effect:
 
-### One pilot, one copilot
+### One pilot, one copilot/gunner
 
+This is the standard "bored friend, can I just tag along with you for a while" scenario.
+Which, of course, is fine. It's a game, it doesn't have to be super serious all the time.
+
+But let's be clear that it isn't a very good allocation of 2% of the team's manpower.
+A copilot can help, sure. He can double the unloading speed, for instance, which is nothing to sneeze at.
+He can help scout for enemy armor and assets, although only the head pilot has the ability to zoom so he is quite restricted in that role.
+And he can man a machine gun. But as discussed before, these guns are mainly cosmetic and have very limited tactical use.
+
+### Full squad, pilot is SL
+
+By adding a full regiment of infantry members to his squad, a pilot SL can enhance his abilities.
+He can now place radios and build HABs without having to coordinate with other squads.
+He can even be the team commander.
+
+But it's a devil's bargain. As a heli pilot, he is never with his squad. 
+When his AT requests ranging for a target or when a HAB needs another ammo crate, the pilot SL is never there to help since he is out flying.
+And if he is on the ground helping his squad, his heli is idle somewhere not helping the team.
+
+You can't perform SL and Pilot roles effectively at the same time, you have to choose one of them.
+
+### Full squad, pilot is not SL
+
+As a solution to the first part of the "Pilot SL" dilemma, sometimes squads experiment with having a pilot squad member instead of SL.
+
+The problem with that configuration is that no other squad leaders on the team can communicate with the pilot, everything has to relayed via his SL.
+If you have played as Squad Leader, you know that communication is one of the major bottlenecks of the SL role.
+You already have the task of talking in local chat, in your squad channel and in the command channel.
+Now you're saying that you, on top of that, want to relay communications between other squad leaders and your pilot?
+
+Unless you are a multitasking comms god, that's not going to work. 
+That heli will become your personal squad heli, to the detriment of the rest of the team.
+And even if you think you're fine with that, chances are high your fellow squad leads will disagree.
