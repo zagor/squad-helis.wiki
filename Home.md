@@ -12,7 +12,7 @@ This is leaving money on the table. We have a powerful resource available that w
 Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively.
 Even if you are an experienced pilot in other games or simulators, the custom non-physics-based flight model and high inertia makes aspects of Squad flight counter-intuitive.
 
-Squad flying is also more "arcade-like" than most simulators. If you fly slow and careful like you are taught in the Squad flight tutorial, you either won't be very useful to your team or you won't survive for very long. 
+Squad flying is also more "arcade-like" than many simulators. If you fly slow and careful like you are taught in Squad flight school, you either won't be very useful to your team or you won't survive for very long. 
 The helis are big heavy transport vehicles, but they are overpowered and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
 
 Nothing in Squad is as fragile as a helicopter's rotors. 
@@ -47,11 +47,11 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 
 ### Complex cooperation
 
-I'll discuss different heli squad configurations later, but typically heli squads are solo squads.
-That means they can't do very much on their own. They always have to cooperate with another squad.
+We'll discuss different heli squad configurations [later](Helicopter-squads), but typically heli squads are solo squads.
+That means they can't do very much on their own. They live to cooperate with other squads.
 
-Many squad leaders find the task of leading their squad and communicating with command complex enough.
-Synchronizing and cooperating with another squad adds one more layer of complexity that not everyone is willing to embrace.
+Many infantry squad leaders find the task of leading their squad and communicating with command complex enough.
+Synchronizing and cooperating with another squad is one more layer of complexity that not everyone is willing to take on.
 
 ### Unclear expectations
 
