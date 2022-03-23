@@ -139,19 +139,19 @@ I recommend treating a TOW FOB as your idling job, that you do when no other urg
 ### Supply chaining
 
 An underrated principle in Squad is that of supply chains.
-The idea is that helis supply not the front-line FOBs but instead drop supplies a little away from the action,
-typically the FOB that previously was the frontline.
-This allows squad logis to get supplies for new HABs without having to go all the way back to main,
-thus gaining a lot of time.
-A simple rule of thumb is to ensure that all second-line FOBs have at least 600 build so that squads can load up a HAB's worth
-whenever they need it.
+The idea is that helis supply not just currently active FOBs but also drop supplies a little away from the action,
+typically the FOBs that previously were on the frontline.
+This allows squad logis to go and get supplies for new HABs without having to go all the way back to main,
+thus saving a lot of time.
+A simple start is to ensure that all second-line FOBs have 600 build.
 
 Supply chaining is especially important on slow-to-drive maps like Skorpo or Lashkar Valley.
 
-It can be a good idea by SLs to create a "dead drop", a radio-only FOB placed a bit to the side away from the heaviest traffic.
-You should ideally place it in such a way that there is an open landing zone masked from the direction of action, 
+A sneakier and more robust method is to create "dead drops", radio-only FOBs positioned a bit away from the action.
+They should ideally be placed in such a way that there is a landing zone masked from the direction of enemies, 
 allowing quick and safe heli landings.
-The lack of a HAB makes a well placed dead drop difficult to find by the enemy, even if they notice helis landing there.
+The lack of a HAB makes well-placed dead drops difficult to find by the enemy, even if they notice helis landing there.
+They therefore tend to survive longer than normal HAB FOBs.
 
 ### Radio drops
 
