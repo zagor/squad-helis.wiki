@@ -1,6 +1,7 @@
 # Helicopters in Squad
 
-While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, most squad players have only a vague idea of what to expect or how to use helicopters to their team's advantage throughout the game.
+While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. 
+As a result, most squad players have only a vague idea of what to expect or how to use helicopters to their team's advantage throughout the game.
 
 This is leaving money on the table. We have a powerful resource available that we are not using to its' full potential. Let's start adressing that.
 
@@ -8,7 +9,8 @@ This is leaving money on the table. We have a powerful resource available that w
 
 ## Learning to fly
 
-Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively. Due to the Even if you are an experienced pilot in other games or simulators, the custom non-physics-based flight model and high inertia makes aspects of Squad flight counter-intuitive.
+Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively.
+Even if you are an experienced pilot in other games or simulators, the custom non-physics-based flight model and high inertia makes aspects of Squad flight counter-intuitive.
 
 Squad flying is also more "arcade-like" than most simulators. If you fly slow and careful like you are taught in the Squad flight tutorial, you either won't be very useful to your team or you won't survive for very long. 
 The helis are big heavy transport vehicles, but they are overpowered and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
