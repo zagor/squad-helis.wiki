@@ -11,7 +11,7 @@ This is leaving money on the table. We have a powerful resource available that w
 Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively. Due to the Even if you are an experienced pilot in other games or simulators, the custom non-physics-based flight model and high inertia makes aspects of Squad flight counter-intuitive.
 
 Squad flying is also more "arcade-like" than most simulators. If you fly slow and careful like you are taught in the Squad flight tutorial, you either won't be very useful to your team or you won't survive for very long. 
-The helis are big heavy transport vehicles, but they are quite overpowered and the game has no stress damage so we wrangle them like acrobatic attack aircraft to be more useful.
+The helis are big heavy transport vehicles, but they are overpowered and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
 
 Nothing in Squad is as fragile as a helicopter's rotors. 
 The tiniest mistake will critically damage your helicopter, and draw sighs and jeers from your teammates. 
