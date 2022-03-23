@@ -4,18 +4,18 @@ Radios can be dropped while the logistics vehicle used is moving. If you act qui
 
 This tactic is not widely known or used, but can be a powerful option. You can place a radio in a hot zone without the enemy knowing it happened. A logi can be kept at a safe distance while the SL moves to the radio point, calls in a heli fly-by and drops a radio. The logi can then safely unload supplies on the edge of radio range.
 
-Alternatively, the same heli used to drop the radio can come around on a second pass and land nearby to unload supplies. While not as stealthy as the first option, such a two-pass drop is still safer than having the heli hover over a point to place a radio and unload in a single pass. To increase the chance of success for a two-pass drop, plan the radio location so that there is a usable landing zone inside the 150m radio supply radius.
+Alternatively, the same heli used to drop the radio can come around on a second pass and land nearby to unload supplies. While not as stealthy as the first option, such a two-pass drop is still safer than having the heli hover over a point to place a radio and unload in a single pass. Plan the radio location so that there is a suitable landing zone at least partially inside the 150m radio action radius.
 
 ## Coordination
 
 Performing a fly-by drop requires careful coordination between the SL on the ground and the helicopter pilot:
 
-1. SL: Choose a location for the radio. Make sure it is reachable by the heli without having to stop. Higher is better than lower, keep the 30m limit in mind. If you are considering a building, pick one with an upper floor and place the radio there.
-1. SL: Mark the desired radio location exactly on the map using the yellow radio mark and go there.
+1. SL: Carefully choose a location for the radio. Keep the heli flight path in mind, don't place the radio under a crane or radio tower. If you are considering buildings, put the radio upstairs.
+1. SL: Mark the planned radio location exactly on the map using the yellow radio mark and go there yourself.
 1. SL: Call the heli and ask for a fly-by drop. Explain to the pilot that he needs to pass directly over the radio mark, as low as he safely can.
 1. Pilot: Set your move mark exactly on the radio creation mark on the map. Analyze the surrounding environment and decide on the best direction to fly for a low pass. Start your flight and tell the SL you are on your way.
 1. SL: Take out the radio and position the orange outline where you want to place it. Bring up your mini-map and zoom it so you can see the heli approaching.
-1. SL: Keep your eyes on the radio. You will have little time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and you will miss your chance.
+1. SL: As the heli approaches, keep your eyes on the radio. You will only have a short time to react. Be ready to click the instant the radio turns green. If you click too early or too late, the game will close the radio and your will miss your chance.
 
 ## Timing
 
