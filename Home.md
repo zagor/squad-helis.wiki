@@ -55,7 +55,11 @@ Synchronizing and cooperating with another squad is one more layer of complexity
 
 ### Unclear expectations
 
-What can I, as SL or commander, reasonably expect helis to do? How does using them more help us win the game? Well, let's start:
+_"What am I, as Pilot, supposed to do? How do I contribute best?"_
+
+_"What should I, as SL or Commander, expect helis to do for the team? How do they help us win the game?"_
+
+Well, let's start:
 
 ## What are helicopters good for?
 
@@ -80,8 +84,8 @@ Leaving the pilot hanging costs precious time and increases the risk for all of 
 
 Heli transport is not recommended for short distances. 
 The time required to coordinate, land, embark, fly, land and disembark is often longer than you think.
-Additionally, short travel distances typically means high enemy presence and you don't want to hot drop a squad into the middle of a firefight.
-Even if a heli can survive a lot of gunfire, the passengers can't.
+Additionally, short distance travel typically means high enemy presence and you don't want to hot drop a squad into the middle of a firefight.
+A heli can absorb a lot of infantry gunfire but squad members can't.
 
 If you are being transported in a heli, don’t casually fire the machine guns.
 Machine gun fire from a heli is like a beacon saying "this heli has a squad in it". 
