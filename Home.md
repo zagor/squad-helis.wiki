@@ -13,7 +13,7 @@ Flying in Squad is difficult and unforgiving. It takes a very long time to learn
 Squad flying is also more "arcade-like" than most simulators. If you fly slow and careful like you are taught in the Squad flight tutorial, you either won't be very useful to your team or you won't survive for very long. 
 The helis are big heavy transport vehicles, but they are quite overpowered and the game has no stress damage so we wrangle them like acrobatic attack aircraft to be more useful.
 
-Nothing in Squad is remotely as fragile as the helicopter rotors. 
+Nothing in Squad is as fragile as a helicopter's rotors. 
 The tiniest mistake will critically damage your helicopter, and draw sighs and jeers from your teammates. 
 You cannot nudge any obstacle, no matter how gently.
 There is zero margin for error. 
