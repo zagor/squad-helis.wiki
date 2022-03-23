@@ -86,7 +86,6 @@ Even if a heli can survive a lot of gunfire, the passengers can't.
 If you are being transported in a heli, don’t casually fire the machine guns.
 Machine gun fire from a heli is like a beacon saying "this heli has a squad in it". 
 This immediately makes it a much more valuable target to shoot down or to observe to see where it lands.
-
 Also, while the pilot and co-pilot are protected from gunfire, occupants in the open rear compartment are not.
 The machine gun fire effectively announces to enemies that this heli has people in it that can be killed by careful shots from the ground.
 Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take you up on it.
