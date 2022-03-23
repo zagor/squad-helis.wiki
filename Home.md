@@ -55,7 +55,7 @@ Synchronizing and cooperating with another squad is one more layer of complexity
 
 ### Unclear expectations
 
-What can I, as SL or commander, reasonably expect helis to help me with? What are they good for? Well, let's start:
+What can I, as SL or commander, reasonably expect helis to do? How does using them more help us win the game? Well, let's start:
 
 ## What are helicopters good for?
 
