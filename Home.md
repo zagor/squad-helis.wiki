@@ -223,7 +223,7 @@ A copilot can be useful, sure:
 * He can help scout for enemy armor and assets, although only the lead pilot has the ability to zoom so he is quite restricted in that role.
 * And he can man a machine gun. But as discussed before, these guns are mainly cosmetic and have very limited tactical use.
 
-But none of these jobs are remotely as useful as being one more pair of boots on the ground, working the objectives.
+None of these jobs are remotely as useful as being one more pair of boots on the ground, working the objectives.
 
 ### Full squad, pilot is SL
 
