@@ -3,7 +3,7 @@
 While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players/youtubers have dug into the heli meta game in much detail. 
 As a result, many squad players have only a vague idea of what to expect or how to use helicopters to their team's advantage throughout the game.
 
-This is leaving money on the table. We have a powerful resource available that we are not using to its' full potential. Let's start adressing that.
+This is leaving money on the table. We have a powerful asset available that we are not using to its' full potential. Let's start adressing that.
 
 / Baxter
 
@@ -38,7 +38,7 @@ There is is no easy fix for this. It is completely rational to mistrust helicopt
 As infantry SL or commander, you need to gauge the skill of the pilots in your team. Talk to them. Observe them.
 Do they seem to know what they are doing? 
 It's understandable to sometimes sigh and strike the helis out of your mental battle plans,
-but don't do it too quickly or you risk throwing away a valuable resource.
+but don't do it too quickly or you risk throwing away a valuable asset.
 
 ### Exaggerated impression of cost
 
@@ -244,5 +244,5 @@ Now you're saying that you, on top of that, want to relay communications between
 
 Unless you are a multitasking comms god, that's not going to work. 
 That heli will become your personal squad taxi, to the detriment of the rest of the team.
-You are intentionally reducing the usefulness of a team resource.
+You are intentionally reducing the usefulness of a team asset.
 Even if you say you're fine with that, chances are high your fellow squad leaders will disagree.
