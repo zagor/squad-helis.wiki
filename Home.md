@@ -73,8 +73,8 @@ Instead of every squad member suiciding to respawn on a more relevant point, cos
 a heli can scoop them up and put them in a new location. 
 This is sometimes combined with placing a new radio.
 
-1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
-This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
+1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are spawnable there may be no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
+This scenario is only rarely combined with placing a radio, due to the urgency of getting every player into the cap zone rather than spending time building a HAB.
 
 1. Mid/late-game attack HABs. Similar to late-game retreat, but often initiated from main rather than the field. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
 As infantry SL, always tell the pilot before you land whether you want to place a radio or not. 
