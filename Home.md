@@ -37,8 +37,8 @@ There is is no easy fix for this. It is completely rational to mistrust helicopt
 
 As infantry SL or commander, you need to gauge the skill of the pilots in your team. Talk to them. Observe them.
 Do they seem to know what they are doing? 
-It's understandable to sometimes sigh and strike the helis out of your mental battle plans,
-but don't do it too quickly or you risk throwing away a valuable asset.
+It's understandable to sometimes sigh and cut the helis out of your battle plan,
+just don't do it routinely.
 
 ### Exaggerated impression of cost
 
@@ -66,8 +66,7 @@ Well, let's start:
 
 Helis move troops long distances significantly faster than logis. There are four main scenarios when this is useful:
 
-1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is crucial. Starting a round without an infantry squad in each heli is like playing the game with one hand tied behind your back. 
-If you want to keep a logi with your squad, put one or two members in the logi and the rest in the heli. Round start transports always place a radio.
+1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing does that like a heli. This is the most common troop transport scenario in Squad. It practically always includes placing a radio.
 
 1. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went another way than they gambled. 
 Instead of every squad member suiciding to respawn on a more relevant point, costing 9 tickets and a 90 second delay,
@@ -77,9 +76,10 @@ This is sometimes combined with placing a new radio.
 1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
 This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
 
-1. Mid/late-game attack HABs. Similar to late-game retreat, but often initiated from main rather than from the field. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
-As infantry SL, make sure to tell the pilot well before you land whether you want to place a radio or not. 
-Leaving the pilot hanging costs precious time and increases the risk for all of you.
+1. Mid/late-game attack HABs. Similar to late-game retreat, but often initiated from main rather than the field. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
+As infantry SL, always tell the pilot before you land whether you want to place a radio or not. 
+Leaving the pilot unsure about this costs precious time and increases the risks for all of you, 
+and after you've jumped out the external heli noise makes communication much more difficult.
 
 Heli transport is not recommended for short distances. 
 The time required to coordinate, land, embark, fly, land and disembark is often longer than you think.
