@@ -46,7 +46,7 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 
 ### Complex cooperation
 
-We'll discuss different heli squad configurations [later](Helicopter-squads), but typically heli squads are solo squads.
+We'll discuss different heli squad configurations below, but typically heli squads are solo squads.
 That means they can't do very much on their own. They exist to cooperate with other squads.
 
 Many infantry squad leaders find the task of leading their squad and communicating with command complex enough.
