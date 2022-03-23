@@ -73,7 +73,7 @@ This is sometimes combined with placing a new radio.
 1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
 This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
 
-1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves dropping a radio and supplies. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
+1. Mid/late-game attack HABs. Similar to late-game retreat, but often initiated from main rather than from the field. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
 As infantry SL, make sure to tell the pilot well before you land whether you want to place a radio or not. 
 Leaving the pilot hanging costs precious time and increases the risk for all of you.
 
@@ -121,7 +121,8 @@ Typically the armor squads will want to build one or more repair stations around
 These cost 500 to build but also consume both construction and ammunition points when repairing and rearming the vehicles, 
 so those FOBs need a nice surplus to ensure the armor squads are healthy.
 
-Armor squads: Identify early where you want to build repair stations and communicate this clearly.
+Armor squad SLs: Identify early where you want to build repair stations and communicate this clearly.
+Depending on other heli workload, this can be done already in the early march-out.
 
 #### TOW FOBs
 
@@ -139,10 +140,10 @@ The idea is that helis supply not the front-line FOBs but instead drop supplies 
 typically the FOB that previously was the frontline.
 This allows squad logis to get supplies for new HABs without having to go all the way back to main,
 thus gaining a lot of time.
-A simple rule of thumb is to ensure that all second-line FOBs have at least 600 build so that squads can go a grab a HAB's worth
-when they need it.
+A simple rule of thumb is to ensure that all second-line FOBs have at least 600 build so that squads can load up a HAB's worth
+whenever they need it.
 
-Supply chaining is especially important on slow-to-drive maps like the Skorpo or Lashkar Valley.
+Supply chaining is especially important on slow-to-drive maps like Skorpo or Lashkar Valley.
 
 It can be a good idea by SLs to create a "dead drop", a radio-only FOB placed a bit to the side away from the heaviest traffic.
 You should ideally place it in such a way that there is an open landing zone masked from the direction of action, 
@@ -151,32 +152,32 @@ The lack of a HAB makes a well placed dead drop difficult to find by the enemy, 
 
 ### Radio drops
 
-This refers to dropping a radio and supplies from a heli to a squad already out on the battlefield.
+This refers to dropping a radio and supplies from a heli to a squad that is already on the battlefield.
 
 This is sometimes the only way to establish new HABs as logis get destroyed or end up stuck in bad locations. 
 The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio.
 The pilot then unloads the supplies and flies away.
 
 This is one of the most dangerous situations for a helicopter. 
-Hovering still above a point makes it visible and shootable from far away, even by handheld AT.
-It also fairly clearly signals what is going on, revealing the radio location to any observing enemy.
+Hovering above a point makes the helicopter visible and attractively killable from far away, even by handheld AT.
+It also quite clearly signals what is going on, revealing the radio location to any observing enemy.
 
 A safer and more stealthy method is to do [Fly-by radio drops](Flyby-Radio-Drops).
 
 ### Back capping
 
 If no infantry squad wants to ride in a heli during round start, it can be used for back capping.
-This is not always a great idea, for two reasons:
+This is not necessarily a great idea, for two reasons:
 
 * Capping a point requires the pilot to exit the heli, which means he needs to land close to the point.
 This is not always easy, especially on mountain maps like Lashkar.
 
-* If you are not using the helis for HAB placement at round start, you are crippling your early game.
+* If you are not using helis to build HABs at round start, you are intentionally crippling your early game.
 Maybe this is because you don't trust your pilot, 
 but then can you trust him to successfully land and cap the point?
 
-A better option is to send a single infantry player with the heli so he can jump out
-from hover instead of having to find a nice parking spot.
+A safer option is to send a single infantry player with the heli so he can jump out
+from hover instead of the pilot having to find a nice parking spot.
 
 ### Scouting
 
@@ -188,3 +189,12 @@ but also HABs and general troop movement is important information.
 
 No. While all helis have two machine guns, it is exceedingly difficult to hit anything with them.
 At most, they can be used to harass enemy helis.
+
+## Helicopter squads
+
+Typically, helicopters squads are just a single pilot. 
+People sometimes experiment with other configurations,
+let's look at some examples and analyze their effect:
+
+### One pilot, one copilot
+
