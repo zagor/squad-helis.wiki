@@ -185,6 +185,10 @@ Helicopters are useful as scouting platforms for identifying enemy locations.
 The primary focus is typically helping to locate tanks and armor, 
 but also HABs and general troop movement is important information.
 
+One of the challenges of scouting is managing to place accurate marks on the map while flying. Practice it offline.
+While calling things out verbally is recommended in urgent situations (_"Squad 4, you are driving into the enemy MBT!"_),
+doing it routinely just floods the command channel. The map is your primary workspace.
+
 ### Attack
 
 No. While all helis have two side machine guns, they are mostly for show. It is exceedingly difficult to hit anything with them.
