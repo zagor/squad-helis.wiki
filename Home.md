@@ -34,11 +34,22 @@ As a result, experienced squad leaders hesitate to put their squads in helicopte
 There is is no easy fix for this. It is completely rational to mistrust helicopters and pilots in Squad. If you are an experienced helicopter pilot, you have a hill to climb in establishing yourself and earning the trust of veterans at the servers you frequent.
 
 As infantry SL or commander, you need to gauge the skill of the pilots in your team. Talk to them. Observe them.
-Do they seem to know what they are doing?
+Do they seem to know what they are doing? 
+It's understandable to sometimes sigh and strike the helis out of your mental battle plans,
+but don't do it too quickly or you risk throwing away a valuable resource.
+
 
 ### Exaggerated impression of cost
 
 Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with the proliferation of inexperienced pilots, calling for a helicopter ride or supply run can feel like putting a lot of value at risk. While the ticket cost of a heli is no higher than that of a simple transport truck, the show and drama of a heli being destroyed amplifies the sense of expensive failure.
+
+### Complex cooperation
+
+I'll discuss different heli squad configurations later, but typically heli squads are solo squads.
+That means they can't do very much on their own. They always have to cooperate with another squad.
+
+Many squad leaders find the task of leading their squad and communicating with command complex enough.
+Synchronizing and cooperating with another squad adds one more layer of complexity that not everyone is willing to embrace.
 
 ### Unclear expectations
 
@@ -150,6 +161,21 @@ Hovering still above a point makes it visible and shootable from far away, even 
 It also fairly clearly signals what is going on, revealing the radio location to any observing enemy.
 
 A safer and more stealthy method is to do [Fly-by radio drops](Flyby-Radio-Drops).
+
+### Back capping
+
+If no infantry squad wants to ride in a heli during round start, it can be used for back capping.
+This is not always a great idea, for two reasons:
+
+* Capping a point requires the pilot to exit the heli, which means he needs to land close to the point.
+This is not always easy, especially on mountain maps like Lashkar.
+
+* If you are not using the helis for HAB placement at round start, you are crippling your early game.
+Maybe this is because you don't trust your pilot, 
+but then can you trust him to successfully land and cap the point?
+
+A better option is to send a single infantry player with the heli so he can jump out
+from hover instead of having to find a nice parking spot.
 
 ### Scouting
 
