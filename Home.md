@@ -62,6 +62,8 @@ This is sometimes combined with placing a new radio.
 This scenario is only rarely combined with placing a radio, due to the urgency of getting people into the cap zone rather than spending time building a HAB.
 
 1. Attack HABs. Similar to late-game retreat, but often initiated from main rather than in the field and usually involves dropping a radio and supplies. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
+As infantry SL, make sure to tell the pilot well before you land whether you want to place a radio or not. 
+Leaving the pilot hanging costs precious time and increases the risk for all of you.
 
 Heli transport is not recommended for short distances. 
 The time required to coordinate, land, embark, fly, land and disembark is often longer than you think.
@@ -76,7 +78,7 @@ Also, while the pilot and co-pilot are protected from gunfire, occupants in the 
 The machine gun fire effectively announces to enemies that this heli has people in it that can be killed by careful shots from the ground.
 Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take you up on it.
 
-### Resupplying FOBs
+### Supply runs
 
 This is often the bulk of activity heli pilots engage in during games. 
 Your job as a pilot is to analyze the map and game and figure out where supplies are needed:
@@ -91,16 +93,12 @@ A FOB running out of ammo is soon helpless against even light armor.
 When that happens they also become more dangerous to resupply, 
 since any armor present isn't chased away by AT and can instead turn its attention to the heli.
 
-Infantry FOBs close to the active objectives are typically the hottest.
-It is vital that pilots follow the command chatter and note vehicle markings on the map, 
-to make informed decisions about where it is reasonably safe to go.
-
 #### Stealth FOBs
 
 Just as important as knowing where to supply is to know where **not** to supply.
-Good teams often build attack HABs behind enemy lines, 
-or secondary defense HABs that have not yet been discovered by the enemy.
-It is important as a pilot to recognize these and not bring a noisy heli hovering there, 
+Good teams often build stealth attack HABs behind enemy lines, 
+or secondary defense HABs that have not been discovered by the enemy.
+It is important as a pilot to recognize these for what they are and not bring a noisy heli there, 
 blowing any stealth advantage out the window.
 
 This is a very common mistake done by pilots eager to help. If unsure, ask!
@@ -111,22 +109,26 @@ Typically the armor squads will want to build one or more repair stations around
 These cost 500 to build but also consume both construction and ammunition points when repairing and rearming the vehicles, 
 so those FOBs need a nice surplus to ensure the armor squads are healthy.
 
+Armor squads: Identify early where you want to build repair stations and communicate this clearly.
+
 #### TOW FOBs
 
 When your team has an active TOW FOB, pilots have no end of work.
 The TOWs cost 500 ammo points per shot, meaning you can only bring two or three shots per supply run.
 
 While it is important to keep a well functioning TOW FOB fed,
-you must also make sure it doesn't consume all your time and take you away from other duties.
-I recommend treating a TOW FOB as your idling job, that you do when no other more urgent tasks are required.
+pilots must also make sure it doesn't consume all your time and pull you away from other battlefield duties.
+I recommend treating a TOW FOB as your idling job, that you do when no other urgent tasks are required.
 
 ### Supply chaining
 
 An underrated principle in Squad is that of supply chains.
-The idea is that helis supply not the front-line FOBs but instead drop supplies some distance away from the action,
-such as the FOB that previously was the front.
+The idea is that helis supply not the front-line FOBs but instead drop supplies a little away from the action,
+typically the FOB that previously was the frontline.
 This allows squad logis to get supplies for new HABs without having to go all the way back to main,
 thus gaining a lot of time.
+A simple rule of thumb is to ensure that all second-line FOBs have at least 600 build so that squads can go a grab a HAB's worth
+when they need it.
 
 Supply chaining is especially important on slow-to-drive maps like the Skorpo or Lashkar Valley.
 
