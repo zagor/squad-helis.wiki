@@ -162,7 +162,7 @@ This is one of the most dangerous situations for a helicopter.
 Hovering above a point makes the helicopter visible and attractively killable from far away, even by handheld AT.
 It also quite clearly signals what is going on, revealing the radio location to any observing enemy.
 
-A safer and more stealthy method is to do [Fly-by radio drops](Flyby-Radio-Drops).
+A safer and less conspicuous method is to do [Fly-by radio drops](Flyby-Radio-Drops).
 
 ### Back capping
 
