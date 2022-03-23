@@ -1,4 +1,4 @@
-Radios can be dropped while the logistics vehicle used is moving. If you act quickly, you can drop a radio from a logi that is speeding past you. You can also drop a radio from a helicopter that is flying past you. There is no speed limit, only a 30m max distance limit between the vehicle and the radio.
+Radios can be dropped while the logistics vehicle used is moving. If you act quickly, you can drop a radio from a logi that is speeding past you. You can also drop a radio from a helicopter that is flying past you. There is no speed limit, only the 30m max distance limit between the vehicle and the radio.
 
 ## Purpose
 
