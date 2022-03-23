@@ -192,9 +192,9 @@ At most, they can be used to harass enemy helis.
 
 ## Helicopter squads
 
-Typically, helicopters squads are just a single pilot. 
-People sometimes experiment with other configurations,
-let's look at some examples and analyze their effect:
+Typically, helicopters squads are just a single pilot.
+But does it have to be that way?
+Let's look at some alternatives and analyze their effect:
 
 ### One pilot, one copilot/gunner
 
