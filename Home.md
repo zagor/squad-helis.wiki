@@ -6,7 +6,9 @@ This is leaving money on the table. We have a powerful resource available that w
 
 / Baxter
 
-## Basic aspects of Squad flying
+## What are helicopters good for?
+
+## Learning to fly
 
 Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively. Due to the custom non-physics-based flight model, some aspects are confusing and counter-intuitive even if you are an experienced pilot in other games or simulators. 
 
@@ -43,8 +45,6 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 ### Unclear expectations
 
 What can I, as SL or commander, reasonably expect helis to help me with? What are they good for? Well, let's start:
-
-## What are helicopters good for?
 
 ### Troop transport
 
