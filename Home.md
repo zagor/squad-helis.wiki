@@ -187,24 +187,29 @@ but also HABs and general troop movement is important information.
 
 ### Attack
 
-No. While all helis have two machine guns, it is exceedingly difficult to hit anything with them.
+No. While all helis have two side machine guns, they are mostly for show. It is exceedingly difficult to hit anything with them.
 At most, they can be used to harass enemy helis.
 
 ## Helicopter squads
 
+### Lead pilot only
+
 Typically, helicopters squads are just a single pilot.
+He has no other priorities than helping the rest of the team with whatever they need.
+
 But does it have to be that way?
 Let's look at some alternatives and analyze their effect:
 
-### One pilot, one copilot/gunner
+### Lead pilot plus copilot/gunner
 
 This is the standard "bored friend, can I just tag along with you for a while" scenario.
 Which, of course, is fine. It's a game, it doesn't have to be super serious all the time.
 
 But let's be clear that it isn't a very good allocation of 2% of the team's manpower.
-A copilot can help, sure. He can double the unloading speed, for instance, which is nothing to sneeze at.
-He can help scout for enemy armor and assets, although only the head pilot has the ability to zoom so he is quite restricted in that role.
-And he can man a machine gun. But as discussed before, these guns are mainly cosmetic and have very limited tactical use.
+A copilot can be useful, sure:
+* He can double the unloading speed which is sometimes useful, but mostly it doesn't really matter.
+* He can help scout for enemy armor and assets, although only the lead pilot has the ability to zoom so he is quite restricted in that role.
+* And he can man a machine gun. But as discussed before, these guns are mainly cosmetic and have very limited tactical use.
 
 ### Full squad, pilot is SL
 
