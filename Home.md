@@ -239,15 +239,15 @@ You can't perform the SL and Pilot roles effectively at the same time. You have 
 
 ### Full squad, pilot is not SL
 
-As a solution to the first part of the "Pilot SL" dilemma, sometimes squads experiment with having a pilot squad member instead of SL.
+As a solution to the "Pilot SL" challenges, sometimes squads experiment with having a pilot squad member instead of SL.
 
 The problem with this configuration is that no other squad leaders on the team can communicate with the pilot, 
 everything has to be relayed via his SL.
-If you have played as Squad Leader, you know that communication is one of the major bottlenecks of the SL role.
+If you have played as Squad Leader, you know that communication is one of the mental challenges of the SL role.
 You already have the task of talking in local chat, in your squad channel and in the command channel.
-Now you're saying that you, on top of that, want to relay communications between other squad leaders and your pilot?
+Now you're saying that you also want to relay communications between other squad leaders and your pilot?
 
-Unless you are a multitasking comms god, that's not going to work. 
+Unless you are a multitasking comms god, that is not going to work. 
 That heli will become your personal squad taxi, to the detriment of the rest of the team.
 You are intentionally reducing the usefulness of a team asset.
 Even if you say you're fine with that, chances are high your fellow squad leaders will disagree.
