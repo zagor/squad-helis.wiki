@@ -8,7 +8,7 @@ Alternatively, the same heli used to drop the radio can come around on a second 
 
 ## Coordination
 
-Pulling this move off requires careful coordination between the SL on the ground and the helicopter pilot:
+Performing a fly-by drop requires careful coordination between the SL on the ground and the helicopter pilot:
 
 1. SL: Choose a location for the radio. Make sure it is reachable by the heli without having to stop. Higher is better than lower, keep the 30m limit in mind. If you are considering a building, pick one with an upper floor and place the radio there.
 1. SL: Mark the desired radio location exactly on the map using the yellow radio mark and go there.
