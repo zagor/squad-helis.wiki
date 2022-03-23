@@ -1,20 +1,40 @@
 # Helicopters in Squad
 
-While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, many squad players have no clear idea what to expect or how to best use helicopters to their team's advantage, beyond rushing a cap at round start. This "leaves money on the table", so to speak. We have a powerful resource that we are often not using anywhere close to its' full potential.
+While infantry strategies have been the topic of countless youtube videos and write-ups, no high-profile players have dug into the heli meta game in much detail. As a result, most squad players have only a vague idea of what to expect or how to use helicopters to their team's advantage throughout the game.
 
-Let's start adressing that.
+This is leaving money on the table. We have a powerful resource available that we are not using to its' full potential. Let's start adressing that.
 
 / Baxter
 
-## Problems with helicopters in Squad
+## Basic aspects of Squad flying
+
+Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively. Due to the custom non-physics-based flight model, some aspects are confusing and counter-intuitive even if you are an experienced pilot in other games or simulators. 
+
+Squad flying is also more "arcade-like" than any simulator. If you fly slow and careful like they teach you in the Squad flight tutorial, you don't live for very long. The helis available are big heavy transport vehicles, but we fly them like acrobat aircraft in order to extend their mission capabilities.
+
+The tiniest mistake will critically damage your helicopter, and draw sighs and jeers from your teammates. 
+Nothing else in Squad is remotely as fragile as the helicopter rotors. 
+You cannot nudge anything, no matter how gently.
+There is zero margin of error. 
+If you touch _anything_, the rotor blows. 
+Not only do you then have to repair it, you cannot start the helicopter again until you have found a vehicle to help push the heli out of the obstacle.
+
+Much of Squad pilot training is gradually shaving away these small mistakes, building consistency and reliability. 
+It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded needing outside help.
+You're not dependable.
+
+## Impediments to improved helicopter use
 
 ### Inexperienced pilots
 
-Flying in Squad is not easy. It requires many many hours of training to master. Most aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash. Or they are so slow to land that they get shot down easily. 
+Many aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash or get shot down.
 
 As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well. Commanders avoid making plans that depend on helicopters, for fear that it will be the weakest link.
 
-There is is no quick fix for this. It is completely rational to mistrust helicopters and pilots in Squad. If you are an experienced helicopter pilot, you have a hill to climb in establishing yourself and earning the trust of veterans at the servers you frequent.
+There is is no easy fix for this. It is completely rational to mistrust helicopters and pilots in Squad. If you are an experienced helicopter pilot, you have a hill to climb in establishing yourself and earning the trust of veterans at the servers you frequent.
+
+As infantry SL or commander, you need to gauge the skill of the pilots in your team. Talk to them. Observe them.
+Do they seem to know what they are doing?
 
 ### Exaggerated impression of cost
 
@@ -22,19 +42,20 @@ Helicopters suffer from [The Bullseye Effect](The-Bullseye-Effect). Coupled with
 
 ### Unclear expectations
 
-What can I, as SL or commander, reasonably expect helis to help me with? What are they good for? Well:
+What can I, as SL or commander, reasonably expect helis to help me with? What are they good for? Well, let's start:
 
 ## What are helicopters good for?
 
 ### Troop transport
 
-Helis move troops long distances significantly faster than logis. There are four main scenarios when this is used:
+Helis move troops long distances significantly faster than logis. There are four main scenarios when this is useful:
 
-1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is practically always combined with placing a radio and unloading supplies.
+1. Round start. Getting squads to strategic points on the map is key to the early game, and nothing can do that like a heli. This is crucial. Starting a round without an infantry squad in each heli is like playing the game with one hand tied behind your back. Don't do it.
+If you want to keep a logi with your squad, put one or two members in the logi and the rest in the heli. Round start transports always place a radio.
 
 1. Early/mid-game regrouping. A squad may find itself on the wrong side of the map because the caps went another way than they gambled. 
-Instead of every squad member suiciding to respawn on a more relevant point, 
-a heli can pick them up and place them in a new location. 
+Instead of every squad member suiciding to respawn on a more relevant point, costing 9 tickets and a 90 second delay,
+a heli can scoop them up and put them in a new location. 
 This is sometimes combined with placing a new radio.
 
 1. Late-game retreating. Games sometimes turn quickly, and if no defense HABs are up there is no way for your team to fall back and defend. A swift heli pickup and hot drop can make a big difference. 
