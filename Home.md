@@ -27,7 +27,7 @@ You're not dependable.
 
 ## Impediments to improved helicopter use
 
-### Inexperienced pilots
+### Low trust in pilots
 
 Many aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash or get shot down.
 
