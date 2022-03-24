@@ -86,9 +86,9 @@ Most standard infantry FOBs never need more than the initial 600 construction po
 but they might still need regular refills of ammo. 
 
 Especially ATs are depending heavily on ammunition availability since they can only carry one or two rockets.
-A FOB running out of ammo is soon helpless against even light armor.
+A FOB running out of ammo is soon helpless against even light vehicles.
 When that happens they also become more dangerous to resupply, 
-since any armor present isn't chased away by AT and can instead turn its attention to the heli.
+since any vehicle present isn't chased away by AT and can instead turn its attention to the heli.
 
 #### Stealth FOBs
 
