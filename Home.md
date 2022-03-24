@@ -11,15 +11,16 @@ This is leaving money on the table. We have a powerful asset available that we a
 
 ### Low trust in pilots
 
-Many aspiring pilots don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash or get shot down.
+There are many good pilots in Squad that can make a big difference to your team.
+But there are also lots of new pilots who don’t have the patience to train extensively offline (_"I bought an online multiplayer game, not an offline heli trainer"_). So they join live servers, practice flying during matches and crash or get shot down.
 
 As a result, experienced squad leaders hesitate to put their squads in helicopters unless they know the pilot well. Commanders avoid making plans that depend on helicopters, for fear that it will be the weakest link.
 
-There is is no easy fix for this. It is completely rational to mistrust helicopters and pilots in Squad. If you are an experienced helicopter pilot, you have a hill to climb in establishing yourself and earning the trust of veterans at the servers you frequent.
+There is is no quick fix for this. It is rational to mistrust helicopters and pilots in Squad. If you are an experienced helicopter pilot, you have a hill to climb in establishing yourself and earning the trust of veterans at the servers you frequent.
 
 As infantry SL or commander, you need to gauge the skill of the pilots in your team. Talk to them. Observe them.
-Do they seem to know what they are doing? 
-It's understandable to sometimes sigh and cut the helis out of your battle plan,
+Do they seem to know what they are doing? Remember the good ones.
+It is understandable to sometimes sigh and cut the helis out of your battle plans,
 just don't do it routinely.
 
 ### Exaggerated impression of cost
