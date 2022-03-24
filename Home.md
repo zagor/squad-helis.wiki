@@ -214,7 +214,7 @@ He can now place radios and build HABs without having to coordinate with other s
 He can even be the team commander.
 
 But it's a devil's bargain. As a heli pilot, he is never with his squad. 
-When his AT requests ranging for a target or when a HAB needs another ammo crate, the pilot SL is never there to help since he is out flying.
+When his AT needs quick ranging for a target or when a HAB needs a new ammo crate, the pilot SL is not there to help since he is out flying.
 And if he is on the ground helping his squad, his heli sits idle somewhere and is not out helping the team.
 
 You can't perform the SL and Pilot roles effectively at the same time. You have to choose one of them.
