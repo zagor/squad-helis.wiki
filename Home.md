@@ -166,7 +166,7 @@ This is not always easy, especially on mountain maps like Lashkar.
 do you really trust him to successfully land and cap the point?
 If he fails, your early game is stalled until another squad abandons their plan and drives there.
 
-A safer option is to send a single infantry player with the heli so he can jump out
+A safer option is to send a single infantry player with the untrusted pilot so he can jump out
 from a hover instead of the pilot having to find a safe parking spot.
 
 ### Scouting
