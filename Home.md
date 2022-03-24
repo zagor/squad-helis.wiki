@@ -7,24 +7,6 @@ This is leaving money on the table. We have a powerful asset available that we a
 
 / Baxter
 
-## Learning to fly
-
-Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively.
-Even if you are an experienced pilot in other games or simulators, the somewhat quirky flight model makes aspects of Squad flight counter-intuitive.
-
-Squad flying is also more "arcade-like" than many simulators. If you fly slow and safe like you are taught in Squad flight school, you either won't be very useful to your team or you won't survive for very long. 
-The helis are big heavy transport vehicles, but they are over-engined and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
-
-Nothing in Squad is as fragile as a helicopter's rotors. 
-The tiniest mistake will critically damage your helicopter (and draw sighs and jeers from your teammates). 
-You cannot nudge any obstacle, no matter how gently. There is zero margin for error. 
-If you touch _anything_, the rotor blows. 
-Not only do you then have to repair it, you often cannot start the helicopter again until you have found a vehicle to push the heli away from of the obstacle.
-
-Much of Squad pilot training is about gradually shaving away these small mistakes, building consistency and reliability. 
-It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded needing outside help.
-You're not dependable.
-
 ## Impediments to improved helicopter use
 
 ### Low trust in pilots
@@ -251,3 +233,21 @@ Unless you are a multitasking comms god, that is not going to work.
 That heli will become your personal squad taxi, to the detriment of the rest of the team.
 You are intentionally reducing the usefulness of a team asset.
 Even if you say you're fine with that, chances are high your fellow squad leaders will disagree.
+
+## Learning to fly
+
+Flying in Squad is difficult and unforgiving. It takes a very long time to learn to fly Squad missions reliably and effectively.
+Even if you are an experienced pilot in other games or simulators, the somewhat quirky flight model makes aspects of Squad flight counter-intuitive.
+
+Squad flying is also more "arcade-like" than many simulators. If you fly slow and safe like you are taught in Squad flight school, you either won't be very useful to your team or you won't survive for very long. 
+The helis are big heavy transport vehicles, but they are over-engined and take no stress damage so we wrangle them like acrobatic aircraft to make them more useful.
+
+Nothing in Squad is as fragile as a helicopter's rotors. 
+The tiniest mistake will critically damage your helicopter (and draw sighs and jeers from your teammates). 
+You cannot nudge any obstacle, no matter how gently. There is zero margin for error. 
+If you touch _anything_, the rotor blows. 
+Not only do you then have to repair it, you often cannot start the helicopter again until you have found a vehicle to push the heli away from of the obstacle.
+
+Much of Squad pilot training is about gradually shaving away these small mistakes, building consistency and reliability. 
+It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded needing outside help.
+You're not dependable.
