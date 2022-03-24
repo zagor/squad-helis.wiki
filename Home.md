@@ -144,8 +144,8 @@ They therefore tend to survive longer than normal HAB FOBs.
 ### Radio drops
 
 This refers to dropping a radio and supplies from a heli to a squad that is already on the battlefield.
+This is sometimes the only way to establish new HABs as logis get destroyed or end up stuck in bad locations.
 
-This is sometimes the only way to establish new HABs as logis get destroyed or end up stuck in bad locations. 
 The typical procedure is that a pilot and an SL agrees on a place to meet and the pilot hovers over the SL who places the radio.
 The pilot then unloads the supplies and flies away.
 
