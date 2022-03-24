@@ -76,6 +76,11 @@ Also, while the pilot and co-pilot are protected from gunfire, occupants in the 
 The machine gun fire effectively announces to enemies that this heli has people in it that can be killed by careful shots from the ground.
 Skilled snipers and infantrymen typically ignore helis but if you loudly announce to them that you are available for killing, some of them may take you up on it.
 
+The machine gun seats are good for something else though: Obstacle spotting. 
+When you are in a gun seat, aim all the way down and then use "mouse look" to look around. 
+You can see outside the aircraft, including the tail, and help the pilot during tight landings.
+Keep it short, such as _"Left side is clear"_ and _"Tail is clear"_.
+
 ### Supply runs
 
 This is often the bulk of activity heli pilots engage in during games. 
