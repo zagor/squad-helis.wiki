@@ -203,6 +203,36 @@ Many gaming monitors have it built-in, but you can also use an application such 
 While calling things out verbally is necessary in urgent situations (_"Squad 4, you are driving into the enemy MBT!"_),
 doing it routinely just floods the command channel. The map is your primary workspace.
 
+#### CH-146 Scout Helicopter
+
+The CH-146 "Griffon" helicopter has a very powerful zoom camera that makes helicopter scouting possible from a great distance.
+Scouting using this camera has its own special benefits and challenges.
+
+This camera can see so far it almost breaks the game.
+Game environment elements (trees, houses, rocks etc) in Squad only render up to a certain distance, something like 800m.
+Beyond that, you only see the ground. 
+However player-controlled elements such as vehicles and, crucuially, emplacements such as HABs have no rendering distance limit.
+This means that beyond the environment rendering distance limit, you can see all vehicles and all emplacements _even when placed inside buildings_.
+
+You can experience this effect when flying a helicopter and looking towards the horizon. 
+You may notice some dark specks beyond where the trees stop rendering. 
+But you can't identify what each speck is.
+With the CH-146 zoom camera, you can.
+
+It's not all easy surfing though, because at those distances you can't place an "observe" or other mark on what you're seeing.
+They only work something like 500m out.
+Instead you are now facing the challenge of trying to orient yourself on the map.
+What are you seeing, and _where_ are you seeing it?
+Saying "I see a tank" isn't useful to anyone,
+but accurately marking its location on the map can win you the game.
+
+In order to be maximally useful, the scout camera should be operated by a separate 1-man squad.
+The reasons for this are:
+* The spotter needs access to command chat and direct comms to relay information verbally as well as using map markers.
+* Squad leaders can place an infinite number of marks, whereas fire team leaders only can place a limited number after which the oldest mark gets removed.
+* The pilot needs to be able to communicate directly with other squad leaders in order to fulfill his other pilot tasks. (See "Helicopter squads" below.)
+
+
 ### Attack
 
 Most people think heli guns are useless, but that's because it's really hard to see where you shoot.
@@ -228,11 +258,11 @@ Let's look at some alternatives and their outcomes:
 This is the standard "bored friend, can I just tag along with you for a while" scenario.
 Which, of course, is fine. It's a game, it doesn't have to be super serious all the time.
 
-But let's be clear that this isn't good allocation of manpower.
+But let's be clear that this isn't optimal allocation of manpower.
 A copilot can be useful, sure:
-* He can double the unloading speed which is sometimes useful, but mostly it doesn't really matter.
+* He can double the unloading speed which is nice, but mostly it doesn't really matter.
 * He can help scout for enemy armor and assets, although only the lead pilot has the ability to zoom so he is quite restricted in that role.
-* He can man a machine gun. But as discussed before, these guns are mainly cosmetic and have limited tactical use.
+* He can man a machine gun. This can be useful if he is skilled
 
 None of these jobs are nearly as useful as being one more pair of boots on the ground, working the objectives.
 
