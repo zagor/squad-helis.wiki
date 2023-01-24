@@ -60,7 +60,8 @@ This is sometimes combined with placing a new radio.
 This scenario is only rarely combined with placing a radio, due to the urgency of getting every player into the cap zone rather than spending time building a HAB.
 
 1. Mid/late-game attack HABs. Similar to late-game retreat, but often initiated from main rather than the field. There is also typically less focus on speed and more on establishing a foothold for sustained attack.
-As infantry SL, always tell the pilot before you land whether you want to place a radio or not. 
+
+As infantry SL getting a ride, always tell the pilot before you land whether you intend to place a radio or not. 
 Leaving the pilot unsure about this costs precious time and increases the risks for all of you, 
 and after you've jumped out the external heli noise makes communication much more difficult.
 
@@ -121,7 +122,7 @@ When your team has an active TOW FOB, pilots have no end of work.
 The TOWs cost 500 ammo points per shot, meaning you can only bring two or three shots per supply run.
 
 While it is important to keep a well functioning TOW FOB fed,
-pilots must also make sure it doesn't consume all your time and pull you away from other battlefield duties.
+as pilot you must also make sure it doesn't consume all your time and pull you away from other battlefield duties.
 I recommend treating a TOW FOB as your idling job, that you do when no other urgent tasks are required.
 
 ### Supply chaining
@@ -179,16 +180,38 @@ from a hover instead of the pilot having to find a safe parking spot.
 
 Helicopters are useful as scouting platforms for identifying enemy locations.
 The primary focus is typically helping to locate tanks and armor, 
-but also HABs and general troop movement is important information.
+but also HABs and troop deployment is important battlefield information.
 
-One of the challenges of scouting is managing to place accurate marks on the map while flying. Practice it offline.
-While calling things out verbally is recommended in urgent situations (_"Squad 4, you are driving into the enemy MBT!"_),
+When scouting, you must always keep moving.
+Hovering in place makes you an easy target for enemy AT or armor.
+One method of observing a single location while evading shots is called "orbiting". 
+It means you fly in an endless right-hand turn. 
+Use free look to look out the right-side window, which now faces the ground.
+This gives you basically the same view as a commander UAV.
+
+One of the challenges of scouting is placing accurate marks on the map while flying. Practice it offline!
+The recommended method is to keep "place observe mark" mapped to a mouse button and use that to mark anything interesting you see.
+You can then open the map and make a proper mark of whatever it is you saw.
+
+When free-looking in the heli, pressing the "place observe mark" button always places the mark at the exact center of the screen.
+But since you have no visual reference in freelook, it is difficult to place marks accurately.
+The fix for this is to enable a permanent crosshair on your display. 
+Many gaming monitors have it built-in, but you can also use an application such as 
+[CrossOver](https://apps.microsoft.com/store/detail/crossover-crosshair-overlay/9MTD5ZLN7NL1) or
+[Crosshair v2](https://apps.microsoft.com/store/detail/crosshair-v2/9N1K9Q56HVXR).
+
+While calling things out verbally is necessary in urgent situations (_"Squad 4, you are driving into the enemy MBT!"_),
 doing it routinely just floods the command channel. The map is your primary workspace.
 
 ### Attack
 
-No. While all helis have two side machine guns, they are mostly for show. It is exceedingly difficult to hit anything with them.
-At most, they can be used to harass enemy helis.
+Most people think heli guns are useless, but that's because it's really hard to see where you shoot.
+Once you use a crosshair, they become quite powerful.
+Heli guns always aim at the center of your screen, whether you are aiming down the sight or not.
+
+It takes takes both a skilled pilot and a skilled gunner, but with the right pair a heli gun crew can inflict a lot of damage to
+supply vehicles (shoot the driver), helicopters (shoot the tail rotor) and even armor crews (shoot the repair man).
+They can also delay or even prevent HAB placement by killing the infantry doing the building.
 
 ## Helicopter squads
 
@@ -232,7 +255,7 @@ As a solution to the "Pilot SL" challenges, sometimes squads experiment with hav
 The problem with this configuration is that no other squad leaders on the team can communicate with the pilot, 
 everything has to be relayed via his SL.
 If you have played as Squad Leader, you know that communication is one of the mental challenges of the SL role.
-You already have the task of talking in local chat, in your squad channel and in the command channel.
+You already have the task of talking in local chat, in your squad channel, in the command channel and in direct-chat with other squad leaders.
 Now you're saying that you also want to relay direct communication between other squad leaders and your pilot?
 
 Unless you are a multitasking comms god, that is not going to work. 
@@ -252,8 +275,8 @@ Nothing in Squad is as fragile as a helicopter's rotors.
 The tiniest mistake will critically damage your helicopter (and draw sighs and jeers from your teammates). 
 You cannot nudge any obstacle, no matter how gently. There is zero margin for error. 
 If you touch _anything_, the rotor blows. 
-Not only do you then have to repair it, you often cannot start the helicopter again until you have found a vehicle to push the heli away from of the obstacle.
+Not only do you then have to repair it, you cannot start the helicopter again until you have pushed the heli clear of the obstacle.
 
 Much of Squad pilot training is about gradually shaving away these small mistakes, building consistency and reliability. 
-It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded needing outside help.
+It doesn't much matter that you can make impressive J-hooks and land in tight spots if every fifth landing leaves you stranded.
 You're not dependable.
